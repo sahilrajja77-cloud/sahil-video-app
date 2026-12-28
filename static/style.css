@@ -16,10 +16,18 @@ body {
 .card {
     width: min(100%, 420px);
     background: white;
-    padding: 28px;
+    padding: 24px;
     border: 1px solid #eee;
-    border-radius: 12px;
+    border-radius: 16px;
     box-shadow: 0 8px 30px #00000012;
+}
+
+.logo {
+  width: 84px;
+  height: 84px;
+  object-fit: contain;
+  margin: 0 auto 12px;
+  display: block;
 }
 
 .brand {
