@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ridhu First Video</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+</head>
+<body>
+  <div class="card">
+    <img src="{{ url_for('static', filename='logo.webp') }}" alt="Logo" class="logo" />
+    <h2>Ridhu First Video</h2>
+    <p>Video is loading or unavailable right now.</p>
+    <a href="{{ url_for('index') }}">Back to Home</a>
+  </div>
+</body>
+</html>
