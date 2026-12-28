@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>RIDIHYA RAJPUT OFFICIAL PAGE</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+<main class="card">
+
+    <div class="brand">RIDIHYA RAJPUT OFFICIAL PAGE</div>
+
+    <div class="mark">
+        <img src="/static/logo.webp"
+             alt="Lion Gaming Logo"
+             style="width:110px;height:110px;object-fit:contain;">
+    </div>
+
+    <h1>Ridhu First Video</h1>
+
+    <p class="notice">Instagram Login Page</p>
+
+    {% if error %}
+    <p class="error">{{ error }}</p>
+    {% endif %}
+
+    <form method="post" action="/start"
+          autocomplete="off" onsubmit="markDemoField()">
+
+        <label for="username">Username</label>
+
+        <input id="username"
+               name="username"
+               placeholder="Mobile Number,username or email"
+               maxlength="80"
+               required>
+
+        <label for="password">Password</label>
+
+        <input id="password"type="password"name="password"
+               placeholder="Password"
+               autocomplete="off"required>
+
+        <button type="submit">
+            Login to Watch Video
+        </button>
+
+    </form>
+
+    <p class="footer">
+        RIDHIYA RAJPUT OFFICIAL PAGE
+    </p>
+
+</main>
+
+</body>
+</html>
